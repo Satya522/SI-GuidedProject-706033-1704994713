@@ -1,7 +1,7 @@
 # Katalon Studio generated artifacts
 bin/
 Libs/
-Reports/
+/Reports/
 output/
 .classpath
 .project
